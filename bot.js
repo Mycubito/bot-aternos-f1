@@ -5,7 +5,7 @@ function createBot() {
         host: 'F1comunidad.aternos.me', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
         port: 51238,                // Puerto predeterminado de Minecraft
         username: 'MaxBotstappen',    // Nombre genérico del bot/NPC dentro del juego
-        version: 26.3              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
+        version: true              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
     });
 
     bot.on('spawn', () => {
