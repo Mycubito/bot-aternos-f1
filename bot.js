@@ -4,7 +4,7 @@ function createBot() {
     const bot = mineflayer.createBot({
         host: 'F1comunidad.aternos.me', // <--- REEMPLAZA ESTO POR LA IP DE TU SERVER
         port: 51238,                // Puerto predeterminado de Minecraft
-        username: 'MaxBotstappend',    // Nombre genérico del bot/NPC dentro del juego
+        username: 'MaxBotstappen',    // Nombre genérico del bot/NPC dentro del juego
         version: false              // Autodetecta la versión exacta del servidor (1.8 a 1.21+)
     });
 
